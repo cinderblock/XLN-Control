@@ -2,8 +2,7 @@
 
 var XLN = require('./XLN.js');
 
-
-var x = new XLN({host: '192.168.1.166'}, function() {
+var x = new XLN({host: '192.168.1.167'}, function() {
   console.log('done');
 });
 
