@@ -130,7 +130,7 @@ class XLN extends React.Component {
 
     this.currentChart = chart;
 
-    this.currentTimeSeries = chart.addTimeSeries(null, {strokeStyle: 'rgba(255, 0, 0, 1)', lineWidth: 2});
+    this.currentTimeSeries = chart.addTimeSeries(null, {strokeStyle: 'rgba(255, 0, 0, 1)', fillStyle: 'rgba(255, 0, 0, 0.5)', lineWidth: 2});
     this.cLimitTimeSeries  = chart.addTimeSeries(null, {strokeStyle: 'rgba(255, 0, 0, 0)', fillStyle: 'rgba(0, 0, 255, 0.5)', lineWidth: 0});
   }
 
